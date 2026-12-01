@@ -55,6 +55,9 @@ dependencies {
             )
         }
         implementation(SykepengerVersions.HTTPCLIENT5_FLUENT)
+        implementation(SykepengerVersions.ORG_JSON) {
+            because("GHSA-ghc9-756g-vrcv: tbd-libs person-pseudo-id drar inn sårbar org.json 20240303 via valkey-java 5.5.0")
+        }
         implementation(SykepengerVersions.SWAGGER_PARSER) {
             because(
                 "GHSA-3w8q-xq97-5j7x: smiley4 ktor-openapi drar inn swagger-parser 2.1.39, som via " +
