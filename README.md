@@ -26,7 +26,7 @@ sykepengerDeployable {
 
 ## Hvem bruker dem
 
-De fleste Kotlin-repoene i team SAS, for eksempel Spleis, Spesialist, Sparkel og Spre. Prosjektene henter pluginene fra Navs Maven-register og angir versjonen i `gradle/libs.versions.toml`.
+De fleste Kotlin-repoene i team SAS, for eksempel Spleis, Spesialist, Sparkel og Spre. Prosjektene angir versjonen i `gradle/libs.versions.toml` og henter pluginene fra GitHub Packages. I CI går det via `navikt/maven-release`, og lokalt via Navs mirror `github-package-registry-mirror.gc.nav.no`, som ikke krever token.
 
 ## Versjoner av avhengigheter
 
