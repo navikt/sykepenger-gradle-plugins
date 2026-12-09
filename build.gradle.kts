@@ -1,7 +1,7 @@
 buildscript {
     dependencies {
         constraints {
-            classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21") {
+            classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0") {
                 because("GHSA-r937-wjx7-w2jp: kotlin-dsl drar inn sårbar kotlin-gradle-plugin 2.4.10")
             }
         }
@@ -16,7 +16,7 @@ plugins {
 group = "no.nav.sykepenger"
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+    implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     implementation("com.google.cloud.tools:jib-gradle-plugin:3.5.4")
     implementation("com.fasterxml.jackson:jackson-bom:2.23.0") // Jib drar inn en gammel versjon ellers
     implementation("org.jlleitschuh.gradle:ktlint-gradle:14.2.0")
